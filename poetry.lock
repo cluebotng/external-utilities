@@ -1331,21 +1331,21 @@ requests = ">=2.14.2"
 
 [[package]]
 name = "python-openstackclient"
-version = "10.6.0"
+version = "10.7.0"
 description = "OpenStack Command-line Client"
 optional = false
 python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "python_openstackclient-10.6.0-py3-none-any.whl", hash = "sha256:1b1f321820fb7a9f94f8119cd80827ab2e55da1afbff2eb8eb50f570d65f3d1c"},
-    {file = "python_openstackclient-10.6.0.tar.gz", hash = "sha256:abca80ab04e40c3045dcedeff55620b58ceb1a5cdb96f437be79f4add64d11b6"},
+    {file = "python_openstackclient-10.7.0-py3-none-any.whl", hash = "sha256:8a13d2bf57a99e3bb4501658ddaafb09e0a9438ed73c7255b3ebdc18c399c14d"},
+    {file = "python_openstackclient-10.7.0.tar.gz", hash = "sha256:91e13a6851459921feab9762ddf5dc697cad344f88b36d61a22140a3713e6291"},
 ]
 
 [package.dependencies]
 cliff = ">=4.17.0"
 cryptography = ">=2.7"
 iso8601 = ">=0.1.11"
-openstacksdk = ">=4.24.0"
+openstacksdk = ">=4.25.0"
 osc-lib = ">=4.7.0"
 "oslo.i18n" = ">=3.15.3"
 python-keystoneclient = ">=3.22.0"
